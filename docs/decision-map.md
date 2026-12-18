@@ -48,6 +48,15 @@
 | Open and close a group of rows | `GroupHeader` (plain in lists, tinted between groups) | Nested groups; a page heading |
 | Show work moving through stages | `KanbanColumn` with `KanbanCard`s | More than six columns; buttons inside cards |
 | Show an attached or uploading file | `FileRow` (row in lists, chip in a composer) | A thumbnail and a type tile together |
+| Show what the person asked the agent | `UserMessage` | An avatar on every message; actions in the bubble |
+| Show the agent's answer | `AIMessage` with `SourceChip`s and `MessageActions` | Actions while streaming; a raw error |
+| Let people copy, rate or regenerate an answer | `MessageActions` | More than four actions in the row |
+| Cite where a fact came from | `SourceChip` (numbered, matches the text) | Full URLs; sources the answer didn't use |
+| Show the steps an agent is taking | `Plan` with `ReasoningStep`s | A Plan for a one-step answer; inner monologue as steps |
+| Offer the next question or task | `SuggestionRow` (two or three) | More than three; things the agent can't do |
+| Give starter prompts on an empty chat | `PromptChip` (three or four, real work) | Generic prompts; chips after the chat starts |
+| Show something the agent made | `ArtifactCard` (card at the end, inline in a list) | Pasting the whole doc into the chat; File row |
+| Let people write to the agent | `Composer` (Stop while running, blocked with a reason) | A disabled box with no reason |
 | Quick settings next to a button (filters, snooze) | `Popover` | A Dialog; a popover inside a popover |
 | Row or page actions behind a More button | `Menu` + `MenuItem` (danger last, after `MenuDivider`) | A row of many buttons |
 | Jump to any record or run a command from the keyboard | `CommandPalette` inside `Dialog` | The only way to reach a feature |

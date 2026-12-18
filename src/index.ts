@@ -71,4 +71,14 @@ export { GroupHeader, type GroupHeaderProps, type GroupHeaderLook } from './comp
 export { KanbanCard, type KanbanCardProps } from './components/kanban-card/KanbanCard';
 export { KanbanColumn, type KanbanColumnProps, type KanbanColumnTone } from './components/kanban-column/KanbanColumn';
 export { FileRow, type FileRowProps, type FileRowLayout, type FileRowState, type FileTypeTone } from './components/file-row/FileRow';
+export { MessageActions, type MessageActionsProps, type MessageRating } from './components/message-actions/MessageActions';
+export { SourceChip, type SourceChipProps } from './components/source-chip/SourceChip';
+export { UserMessage, type UserMessageProps } from './components/user-message/UserMessage';
+export { AIMessage, type AIMessageProps, type AIMessageState } from './components/ai-message/AIMessage';
+export { ReasoningStep, type ReasoningStepProps, type ReasoningStepState } from './components/reasoning-step/ReasoningStep';
+export { Plan, type PlanProps } from './components/plan/Plan';
+export { SuggestionRow, type SuggestionRowProps } from './components/suggestion-row/SuggestionRow';
+export { PromptChip, type PromptChipProps } from './components/prompt-chip/PromptChip';
+export { ArtifactCard, type ArtifactCardProps, type ArtifactKind, type ArtifactLayout } from './components/artifact-card/ArtifactCard';
+export { Composer, type ComposerProps, type ComposerBlocked } from './components/composer/Composer';
 export { cx } from './lib/cx';

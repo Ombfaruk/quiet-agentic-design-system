@@ -95,3 +95,20 @@ Notes:
 - Table cell and List row heights follow the density tokens `row/table` and `row/list`.
 - File row picks the tile colour from the extension (PDF red, DOC blue, XLS green, images violet); Figma shows PDF only.
 - Kanban card dragging uses a 2 degree tilt and the large elevation, as in Figma. Drag and drop itself is up to the app.
+
+## Added in Sprint 8 (AI)
+
+| Token | Value | Used by | Why it is NewPart |
+|---|---|---|---|
+| message/bubble-max-width | 480 | User message bubble | Max width in Figma |
+| message/width | 640 | AI message | Fixed frame width in Figma |
+| composer/max-width | 720 | Composer | Fixed frame width in Figma |
+| composer/max-height | 200 | Composer text box | Not in Figma; stops the box growing past about 8 lines |
+| artifact-card/width | 360 | Artifact card (card) | Fixed frame width in Figma |
+| prompt-chip/width | 260 | Prompt chip | Fixed frame width in Figma |
+
+Notes:
+- Figma's Composer shows no icon on Send while running; code shows a small square Stop button so the action is clear.
+- AI message hides its actions while streaming and its sources until the answer is done.
+- Plan's toggle is the chevron button only, so the progress bar stays readable on its own.
+- Patterns/Agent chat shows the AI components together in one turn and on an empty start page.

@@ -684,6 +684,12 @@
   --nav-width: 232px;
   --kanban-column-width: 288px;
   --file-chip-width: 240px;
+  --message-bubble-max-width: 480px;
+  --message-width: 640px;
+  --composer-max-width: 720px;
+  --artifact-card-width: 360px;
+  --prompt-chip-width: 260px;
+  --composer-max-height: 200px;
   --elevation-xs: 0px 1px 2px 0px var(--shadow-soft);
   --elevation-sm: 0px 1px 2px 0px var(--shadow-soft), 0px 2px 6px 0px var(--shadow-soft);
   --elevation-md: 0px 2px 6px 0px var(--shadow-soft), 0px 8px 24px 0px var(--shadow-medium);
