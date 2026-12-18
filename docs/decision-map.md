@@ -34,3 +34,11 @@
 | Name the series of a chart | `LegendItem` | Coloured text |
 | Group a topic | `Card` | Nested cards |
 | Ask for focused input or confirmation | `Dialog` | A new page |
+| Show one record without leaving a list | `Drawer` | A Dialog with a long form; a drawer inside a drawer |
+| Quick settings next to a button (filters, snooze) | `Popover` | A Dialog; a popover inside a popover |
+| Row or page actions behind a More button | `Menu` + `MenuItem` (danger last, after `MenuDivider`) | A row of many buttons |
+| Jump to any record or run a command from the keyboard | `CommandPalette` inside `Dialog` | The only way to reach a feature |
+| Tell the person about a state of this page | `Callout` | A Toast; more than one per area |
+| Something that affects the whole session (billing, viewing as) | `SystemBar` | A Callout repeated on every page |
+| Confirm an action that just happened, offer Undo | `Toast` | A Callout; a Toast that asks a question |
+| Name an icon-only button or show its shortcut | `Tooltip` | Hiding needed information in a tooltip |

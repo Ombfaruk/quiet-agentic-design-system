@@ -671,6 +671,16 @@
   --multi-value-token-height: 22px;
   --property-row-label-width: 120px;
   --progress-width: 240px;
+  --tooltip-height: 26px;
+  --tooltip-width-rich: 240px;
+  --toast-width: 360px;
+  --menu-width: 240px;
+  --popover-width-sm: 280px;
+  --popover-width-md: 360px;
+  --drawer-width-md: 420px;
+  --drawer-width-lg: 560px;
+  --command-palette-width: 640px;
+  --command-palette-search-height: 52px;
   --elevation-xs: 0px 1px 2px 0px var(--shadow-soft);
   --elevation-sm: 0px 1px 2px 0px var(--shadow-soft), 0px 2px 6px 0px var(--shadow-soft);
   --elevation-md: 0px 2px 6px 0px var(--shadow-soft), 0px 8px 24px 0px var(--shadow-medium);

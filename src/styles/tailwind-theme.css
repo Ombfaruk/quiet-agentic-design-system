@@ -218,6 +218,16 @@
   --spacing-multi-value-token-height: var(--multi-value-token-height);
   --spacing-property-row-label-width: var(--property-row-label-width);
   --spacing-progress-width: var(--progress-width);
+  --spacing-tooltip-height: var(--tooltip-height);
+  --spacing-tooltip-width-rich: var(--tooltip-width-rich);
+  --spacing-toast-width: var(--toast-width);
+  --spacing-menu-width: var(--menu-width);
+  --spacing-popover-width-sm: var(--popover-width-sm);
+  --spacing-popover-width-md: var(--popover-width-md);
+  --spacing-drawer-width-md: var(--drawer-width-md);
+  --spacing-drawer-width-lg: var(--drawer-width-lg);
+  --spacing-command-palette-width: var(--command-palette-width);
+  --spacing-command-palette-search-height: var(--command-palette-search-height);
   --spacing-input-height: var(--input-height);
   --spacing-input-pad-x: var(--input-pad-x);
   --spacing-card-pad: var(--card-pad);

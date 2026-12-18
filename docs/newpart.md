@@ -52,3 +52,22 @@ Notes:
 - Priority icon and Progress ring are drawn as SVG; their bar sizes and stroke widths (2, 2.5, 3.5) are SVG geometry, not tokens.
 - Metric down arrow: Figma uses arrow-right; code turns arrow-up-right by 90 degrees so up and down match.
 - Bar radii that equal half the height (progress tracks, segments, step nodes) use `rounded-full`.
+
+## Added in Sprint 5 (Containers)
+
+| Token | Value | Used by | Note |
+|---|---|---|---|
+| tooltip/height | 26 | Tooltip (plain, shortcut) | Figma pads 5 top and bottom, off the scale; code centres the text in a 26 high box |
+| tooltip/width-rich | 240 | Tooltip (rich) | Fixed frame width in Figma |
+| toast/width | 360 | Toast | Fixed frame width in Figma |
+| menu/width | 240 | Menu | Fixed frame width in Figma |
+| popover/width-sm, popover/width-md | 280, 360 | Popover | Fixed frame widths in Figma |
+| drawer/width-md, drawer/width-lg | 420, 560 | Drawer | Fixed frame widths in Figma |
+| command-palette/width | 640 | Command palette | Fixed frame width in Figma |
+| command-palette/search-height | 52 | Command palette search row | Off the spacing scale in Figma |
+
+Notes:
+- Menu, Popover and Tooltip are built without extra packages: Menu and Popover open below their trigger, close on Escape and outside clicks, and return focus. Drawer uses Radix Dialog like Dialog.
+- Drawer is full height in code; Figma shows a 640 high frame. Its left corners use radius 16, the right corners are square.
+- System bar action is underlined text so it reads as a link on every tone; Figma shows plain medium text.
+- Menu group label and divider are exported as MenuGroupLabel and MenuDivider.
