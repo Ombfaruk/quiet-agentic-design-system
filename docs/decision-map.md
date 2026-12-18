@@ -57,6 +57,12 @@
 | Give starter prompts on an empty chat | `PromptChip` (three or four, real work) | Generic prompts; chips after the chat starts |
 | Show something the agent made | `ArtifactCard` (card at the end, inline in a list) | Pasting the whole doc into the chat; File row |
 | Let people write to the agent | `Composer` (Stop while running, blocked with a reason) | A disabled box with no reason |
+| Say what starts a workflow | `TriggerPill` at the top of the flow | A code name for the event; two triggers in one pill |
+| Join rules or steps with IF, AND, OR, THEN | `Combinator` | Symbols; lower case; AND and OR mixed in one block |
+| Write one rule as a sentence | `ConditionRow` (field, operator, value) | Symbols like > or ==; an error shown only by colour |
+| Group rules that must all or any be true | `ConditionBlock` (AND or OR) | Mixed AND/OR rows; more than two levels of nesting |
+| Show one step of an automation | `NodeCard` (trigger, action, AI step, condition, delay) | Raw JSON in the summary; settings inside the card |
+| Join steps and add or branch between them | `Connector` (plain, add, branch) | Free lines with no keyboard way to add a step |
 | Quick settings next to a button (filters, snooze) | `Popover` | A Dialog; a popover inside a popover |
 | Row or page actions behind a More button | `Menu` + `MenuItem` (danger last, after `MenuDivider`) | A row of many buttons |
 | Jump to any record or run a command from the keyboard | `CommandPalette` inside `Dialog` | The only way to reach a feature |

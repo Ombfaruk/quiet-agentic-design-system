@@ -112,3 +112,16 @@ Notes:
 - AI message hides its actions while streaming and its sources until the answer is done.
 - Plan's toggle is the chevron button only, so the progress bar stays readable on its own.
 - Patterns/Agent chat shows the AI components together in one turn and on an empty start page.
+
+## Added in Sprint 9 (Workflow)
+
+| Token | Value | Used by | Why it is NewPart |
+|---|---|---|---|
+| node-card/width | 320 | Node card, Connector (branch) | Fixed frame width in Figma |
+
+Notes:
+- Figma's Condition block shows "All of these are true" for both AND and OR. Code says "Any of these is true" for OR.
+- Figma uses the flash icon for every Trigger pill kind. Code uses clock for schedule.
+- Condition row writes its error under the row and links it with aria-describedby; Figma only turns the value red, which is colour alone.
+- Node card selected uses `border/focus` with the focus shadow at the normal border width; Figma draws a 1.5 stroke, which is off the scale.
+- Patterns/Workflow builder shows a tool Page header, a vertical flow of Node cards and the selected step's Condition block.
