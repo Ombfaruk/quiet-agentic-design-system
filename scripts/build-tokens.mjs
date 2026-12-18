@@ -10,7 +10,7 @@ function val(name, x) {
   if (isRef(x)) return ref(x);
   if (typeof x === 'number') {
     if (/^(font-weight|stroke)\//.test(name)) return String(x);
-    if (DIM.test(name) || name.includes('height') || name.includes('width')) return `${x}px`;
+    if (DIM.test(name) || name.includes('height') || name.includes('width') || name.includes('overlap')) return `${x}px`;
     return String(x);
   }
   if (name.startsWith('font-family/')) return `"${x}", ${x.includes('Mono') ? 'ui-monospace, monospace' : 'ui-sans-serif, system-ui, sans-serif'}`;
