@@ -1,0 +1,20 @@
+# Quiet Agentic Design System
+
+Tokens, 78 icons and React components coded from the Figma design system, with Storybook.
+
+**Storybook:** https://ombfaruk.github.io/quiet-agentic-design-system/
+
+```bash
+npm install
+npm run storybook   # local Storybook on :6006
+npm run check       # lint, typecheck, tests, build
+```
+
+```tsx
+import 'quiet-agentic-design-system/styles.css';
+import { Button, Dialog, Icon } from 'quiet-agentic-design-system';
+
+<html data-brand="mono" data-theme="light" data-density="default">
+```
+
+Start with [AGENTS.md](./AGENTS.md).
