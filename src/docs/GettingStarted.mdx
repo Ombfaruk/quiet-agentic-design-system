@@ -1,4 +1,4 @@
-import { Meta } from '@storybook/addon-docs/blocks';
+import { Meta, Markdown } from '@storybook/addon-docs/blocks';
 
 <Meta title="Getting started" />
 
@@ -29,11 +29,11 @@ Modes are data attributes. Set them on `<html>` or on any wrapper to scope them.
 <html data-brand="mono" data-theme="light" data-density="default">
 ```
 
-| Attribute | Options |
+<Markdown>{`| Attribute | Options |
 |---|---|
-| `data-brand` | `mono`, `blue`, `forest` |
-| `data-theme` | `light`, `dark` |
-| `data-density` | `compact`, `default`, `comfortable` |
+| \`data-brand\` | \`mono\`, \`blue\`, \`forest\` |
+| \`data-theme\` | \`light\`, \`dark\` |
+| \`data-density\` | \`compact\`, \`default\`, \`comfortable\` |`}</Markdown>
 
 ## 4. Use a component
 
@@ -58,8 +58,8 @@ Tailwind utilities use the Figma names: `bg-surface-sheet`, `text-text-secondary
 
 ## Develop
 
-| Command | What it does |
+<Markdown>{`| Command | What it does |
 |---|---|
-| `npm run storybook` | This site, locally |
-| `npm run check` | Lint, raw-value check, typecheck, tests, build |
-| `npm run tokens` | Rebuild CSS from `tokens/tokens.json` |
+| \`npm run storybook\` | This site, locally |
+| \`npm run check\` | Lint, raw-value check, typecheck, tests, build |
+| \`npm run tokens\` | Rebuild CSS from \`tokens/tokens.json\` |`}</Markdown>
