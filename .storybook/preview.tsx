@@ -33,7 +33,6 @@ const preview: Preview = {
     controls: { expanded: true },
     a11y: { test: 'error' },
     backgrounds: { disable: true },
-    },
   },
   tags: ['autodocs'],
 };
