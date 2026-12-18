@@ -11,3 +11,19 @@
     font-family: var(--font-body);
   }
 }
+
+/* Motion for Spinner and Skeleton. Not Figma variables yet (see docs/newpart.md). */
+@theme {
+  --animate-spin: spin 800ms linear infinite;
+  --animate-pulse: pulse 1600ms ease-in-out infinite;
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes pulse {
+    50% {
+      opacity: 0.5;
+    }
+  }
+}

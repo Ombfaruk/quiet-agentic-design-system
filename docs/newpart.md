@@ -11,3 +11,19 @@ Values the Figma components use that are **not Figma variables yet**. They live 
 | `overlay/width-lg` | Dialog lg | 720 |
 | Confirm icon tile radius 8, size 32 | Dialog confirm | unbound in Figma; uses `radius/8`, `size/32` |
 | Tinted card inner header radius 12 | Card tinted | unbound in Figma; uses `card/radius` |
+
+## Added in Sprint 2 (Base)
+
+| Token | Value | Used by | Note |
+|---|---|---|---|
+| skeleton/width-line | 160 | Skeleton line | Figma shape size, not a variable |
+| skeleton/width-line-short | 96 | Skeleton line short | |
+| skeleton/width-title | 200 | Skeleton title | |
+| skeleton/width-block | 240 | Skeleton block | |
+| skeleton/height-block | 120 | Skeleton block | |
+| avatar-group/overlap-20/24/32 | 5 / 6 / 8 | Avatar group | Negative gap in Figma; 5 is off the spacing scale |
+| motion: spin 800ms, pulse 1600ms | | Spinner, Skeleton | Figma has no motion variables; defined in src/styles/index.css |
+
+Open questions for Figma:
+- Divider: the labelled default variant uses border/subtle lines while the plain default uses border/default. Code uses the chosen style for both.
+- Logo mark size 20 and Spinner size 20 weren't fully specified; code uses Label/11 Medium and a 2px stroke.
