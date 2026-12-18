@@ -16,4 +16,18 @@ export { Divider, type DividerProps, type DividerOrientation, type DividerStyle 
 export { Spinner, type SpinnerProps, type SpinnerSize, type SpinnerTone } from './components/spinner/Spinner';
 export { Skeleton, type SkeletonProps, type SkeletonShape } from './components/skeleton/Skeleton';
 export { LogoMark, type LogoMarkProps, type LogoMarkSize, type LogoMarkStyle } from './components/logo-mark/LogoMark';
+export { SplitButton, splitButtonVariants, type SplitButtonProps, type SplitButtonVariant, type SplitButtonSize } from './components/split-button/SplitButton';
+export { SegmentedControl, type SegmentedControlProps, type SegmentOption, type SegmentedControlSize } from './components/segmented-control/SegmentedControl';
+export { FilterChip, type FilterChipProps, type FilterChipSize } from './components/filter-chip/FilterChip';
+export { Search, type SearchProps, type SearchLook } from './components/search/Search';
+export { Select, type SelectProps, type SelectSize } from './components/select/Select';
+export { Textarea, type TextareaProps } from './components/textarea/Textarea';
+export { Checkbox, type CheckboxProps, type CheckboxValue } from './components/checkbox/Checkbox';
+export { Radio, type RadioProps } from './components/radio/Radio';
+export { Switch, type SwitchProps, type SwitchSize } from './components/switch/Switch';
+export { ChoiceRow, type ChoiceRowProps } from './components/choice-row/ChoiceRow';
+export { Field, type FieldProps } from './components/field/Field';
+export { Slider, type SliderProps } from './components/slider/Slider';
+export { ChoiceCard, type ChoiceCardProps } from './components/choice-card/ChoiceCard';
+export { MultiValueInput, type MultiValueInputProps, type MultiValueToken } from './components/multi-value-input/MultiValueInput';
 export { cx } from './lib/cx';
