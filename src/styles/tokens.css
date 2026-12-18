@@ -668,6 +668,7 @@
   --avatar-group-overlap-20: 5px;
   --avatar-group-overlap-24: 6px;
   --avatar-group-overlap-32: 8px;
+  --multi-value-token-height: 22px;
   --elevation-xs: 0px 1px 2px 0px var(--shadow-soft);
   --elevation-sm: 0px 1px 2px 0px var(--shadow-soft), 0px 2px 6px 0px var(--shadow-soft);
   --elevation-md: 0px 2px 6px 0px var(--shadow-soft), 0px 8px 24px 0px var(--shadow-medium);
