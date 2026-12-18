@@ -2,6 +2,13 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). Versions stay below 1.0.0 until all 86 Figma components are coded; 1.0.0 is the first complete release.
 
+## [0.6.0] - 2026-12-18
+
+### Added
+- 8 Data components: Table header cell, Table cell, Table row, List row, Group header, Kanban card, Kanban column, File row, plus a small Table helper. Each has tests with axe and a Storybook page under Components/Data.
+- Sortable table headings set aria-sort; Table row shows selection with its checkbox; Group header toggles its rows with aria-expanded.
+- NewPart tokens `kanban/column-width` (288) and `file-chip/width` (240).
+
 ## [0.5.0] - 2026-12-18
 
 ### Added
@@ -68,6 +75,7 @@ All notable changes to the Quiet Agentic Design System. The format follows [Keep
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[0.6.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.4.1...v0.5.0
 [0.4.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.3.1...v0.4.0
