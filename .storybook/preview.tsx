@@ -33,6 +33,16 @@ const preview: Preview = {
     controls: { expanded: true },
     a11y: { test: 'error' },
     backgrounds: { disable: true },
+    options: {
+      storySort: {
+        order: [
+          'Introduction', 'Getting started', 'For AI agents', 'Changelog',
+          'Foundations', ['Tokens', 'Icons'],
+          'Components', ['Base', 'Actions', 'Inputs', 'Display', 'Containers', 'Navigation', 'Data', 'AI', 'Workflow'],
+          'Patterns',
+        ],
+      },
+    },
   },
   tags: ['autodocs'],
 };

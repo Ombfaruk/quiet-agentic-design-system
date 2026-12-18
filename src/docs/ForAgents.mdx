@@ -1,0 +1,38 @@
+import { Meta, Markdown } from '@storybook/addon-docs/blocks';
+import agents from '../../AGENTS.md?raw';
+import rules from '../../docs/rules.md?raw';
+import map from '../../docs/decision-map.md?raw';
+import newpart from '../../docs/newpart.md?raw';
+
+<Meta title="For AI agents" />
+
+# For AI agents
+
+This design system is written to be read by an agent before it designs or codes a screen. The same files guide people. They live in the repo, so an agent reads the version that matches the code.
+
+| File | What an agent gets from it |
+|---|---|
+| `AGENTS.md` | The entry point: what this is, the rules, where things live |
+| `docs/rules.md` | Rules with values and the check that enforces each one |
+| `docs/decision-map.md` | Which component to use for which job, and what not to use |
+| Docs contract on each component page | What it is, use for, never, checks (under 2 KB each) |
+| `docs/newpart.md` | Values Figma hardcodes, kept as labelled NewPart tokens |
+| `tokens/tokens.json` | Every token with its Figma name |
+
+The checks are real: CI fails on raw values, axe violations, failed contrast and type errors, so an agent's pull request is held to the same bar as a person's.
+
+---
+
+<Markdown>{agents}</Markdown>
+
+---
+
+<Markdown>{rules}</Markdown>
+
+---
+
+<Markdown>{map}</Markdown>
+
+---
+
+<Markdown>{newpart}</Markdown>

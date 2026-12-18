@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Keycap } from './Keycap';
 
 const meta = {
-  title: 'Components/Keycap',
+  title: 'Components/Base/Keycap',
   component: Keycap,
   args: { children: '⌘', size: 'sm', tone: 'default' },
   parameters: {

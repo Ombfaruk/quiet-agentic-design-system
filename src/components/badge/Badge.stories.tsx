@@ -5,7 +5,7 @@ const tones = Object.keys(badgeTones) as BadgeTone[];
 const looks: BadgeLook[] = ['subtle', 'solid', 'outline'];
 
 const meta = {
-  title: 'Components/Badge',
+  title: 'Components/Base/Badge',
   component: Badge,
   args: { children: 'Active', tone: 'success', look: 'subtle', size: 'sm' },
   parameters: {

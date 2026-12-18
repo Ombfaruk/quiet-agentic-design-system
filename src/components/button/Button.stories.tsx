@@ -5,7 +5,7 @@ const variants: ButtonVariant[] = ['primary', 'secondary', 'soft', 'ghost', 'dan
 const sizes: ButtonSize[] = ['xs', 'sm', 'md', 'lg', 'xl'];
 
 const meta = {
-  title: 'Components/Button',
+  title: 'Components/Actions/Button',
   component: Button,
   args: { children: 'Button', variant: 'primary', size: 'md' },
   parameters: {

@@ -4,7 +4,7 @@ import { Spinner, type SpinnerSize } from './Spinner';
 const sizes: SpinnerSize[] = [12, 16, 20, 24];
 
 const meta = {
-  title: 'Components/Spinner',
+  title: 'Components/Base/Spinner',
   component: Spinner,
   args: { size: 16, tone: 'default' },
   parameters: {

@@ -1,0 +1,65 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Getting started" />
+
+# Getting started
+
+## 1. Build the package
+
+```sh
+git clone https://github.com/Ombfaruk/quiet-agentic-design-system.git
+cd quiet-agentic-design-system
+npm ci
+npm run build   # writes dist/ (components, types, styles.css, tokens.css)
+```
+
+React 18 or newer is a peer dependency.
+
+## 2. Load the styles once
+
+```tsx
+import 'quiet-agentic-design-system/styles.css';
+```
+
+## 3. Pick the modes
+
+Modes are data attributes. Set them on `<html>` or on any wrapper to scope them.
+
+```html
+<html data-brand="mono" data-theme="light" data-density="default">
+```
+
+| Attribute | Options |
+|---|---|
+| `data-brand` | `mono`, `blue`, `forest` |
+| `data-theme` | `light`, `dark` |
+| `data-density` | `compact`, `default`, `comfortable` |
+
+## 4. Use a component
+
+```tsx
+import { Button, Field, Input } from 'quiet-agentic-design-system';
+
+export function Invite() {
+  return (
+    <form className="flex flex-col gap-16">
+      <Field label="Work email" hint="We'll send the invite here">
+        <Input type="email" placeholder="you@company.com" />
+      </Field>
+      <Button variant="primary">Send invite</Button>
+    </form>
+  );
+}
+```
+
+## 5. Style your own layout with tokens
+
+Tailwind utilities use the Figma names: `bg-surface-sheet`, `text-text-secondary`, `border-border-subtle`, `p-16` (16px), `rounded-card-radius`, `type-body-13-regular`, `shadow-elevation-xs`. Spacing keys are pixels.
+
+## Develop
+
+| Command | What it does |
+|---|---|
+| `npm run storybook` | This site, locally |
+| `npm run check` | Lint, raw-value check, typecheck, tests, build |
+| `npm run tokens` | Rebuild CSS from `tokens/tokens.json` |
