@@ -237,6 +237,7 @@
   --spacing-artifact-card-width: var(--artifact-card-width);
   --spacing-prompt-chip-width: var(--prompt-chip-width);
   --spacing-composer-max-height: var(--composer-max-height);
+  --spacing-node-card-width: var(--node-card-width);
   --spacing-input-height: var(--input-height);
   --spacing-input-pad-x: var(--input-pad-x);
   --spacing-card-pad: var(--card-pad);

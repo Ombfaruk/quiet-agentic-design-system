@@ -53,6 +53,8 @@ const pairs: [fg: string, bg: string][] = [
   ['text/primary', 'status/critical/subtle'],
   ['text/secondary', 'surface/muted-strong'],
   ['status/critical/text', 'surface/sheet'],
+  // Workflow (Sprint 9)
+  ['status/critical/text', 'surface/muted'],
   ...tones.flatMap((t): [string, string][] => [
     [`status/${t}/text`, `status/${t}/subtle`],
     [`status/${t}/text`, 'surface/sheet'],

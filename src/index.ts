@@ -81,4 +81,10 @@ export { SuggestionRow, type SuggestionRowProps } from './components/suggestion-
 export { PromptChip, type PromptChipProps } from './components/prompt-chip/PromptChip';
 export { ArtifactCard, type ArtifactCardProps, type ArtifactKind, type ArtifactLayout } from './components/artifact-card/ArtifactCard';
 export { Composer, type ComposerProps, type ComposerBlocked } from './components/composer/Composer';
+export { TriggerPill, type TriggerPillProps, type TriggerKind } from './components/trigger-pill/TriggerPill';
+export { Combinator, type CombinatorProps, type CombinatorOp } from './components/combinator/Combinator';
+export { ConditionRow, type ConditionRowProps, type ConditionPart } from './components/condition-row/ConditionRow';
+export { ConditionBlock, type ConditionBlockProps, type ConditionBlockOp } from './components/condition-block/ConditionBlock';
+export { NodeCard, type NodeCardProps, type NodeType } from './components/node-card/NodeCard';
+export { Connector, type ConnectorProps, type ConnectorKind } from './components/connector/Connector';
 export { cx } from './lib/cx';

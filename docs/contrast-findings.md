@@ -43,3 +43,5 @@ Containers (0.4.0) add three rows: `text/tertiary` again (menus and the command 
 Navigation (0.5.0) adds one row: the tertiary count inside a selected pill Tab. The same `text/tertiary` fix covers it. Figma's inverse hover and selected fills for Nav item and Icon rail item are a solid `text/inverse` layer at 100%, which would hide the white label; code uses `text/inverse` at 10% (hover) and 15% (selected) over `surface/inverse` instead.
 
 Data (0.6.0) adds five rows, all `text/tertiary`: table header labels and the counts on tinted Kanban columns. The same one-step-darker `text/tertiary` fix covers them.
+
+Workflow (1.0.0) adds no new failing pairs. The open items for Figma are the `text/tertiary` step (all `text/tertiary` rows above), the dark-mode solid badges and `interactive/danger-text` on its hover fill.

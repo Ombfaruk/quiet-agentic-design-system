@@ -34,7 +34,7 @@ React components, icons and tokens coded from Omar's Figma design system (file `
 `npm run check` (lint, typecheck, tests incl. axe and token contrast, build) and `npm run build-storybook`. CI runs the same.
 
 ## Versions
-Semantic versioning, below 1.0.0 until all 86 Figma components are coded. Bump `package.json` and add a `CHANGELOG.md` entry in the PR; merging to `main` tags `vX.Y.Z` and publishes a GitHub Release.
+Semantic versioning. 1.0.0 was the first release with all 86 Figma components. Fixes bump the patch, new components or props bump the minor, breaking changes to a component's props bump the major. Bump `package.json` and add a `CHANGELOG.md` entry in the PR; merging to `main` tags `vX.Y.Z` and publishes a GitHub Release.
 
 ## Branches and commits
 One branch per change: `feat/…`, `fix/…`, `chore/…`, `docs/…`. Conventional commit messages. Every PR needs green CI before merge.
