@@ -2,6 +2,11 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). Versions stay below 1.0.0 until all 86 Figma components are coded; 1.0.0 is the first complete release.
 
+## [0.2.3] - 2026-12-18
+
+### Fixed
+- Tables on the Introduction, Getting started and For AI agents pages now render as tables instead of raw pipes.
+
 ## [0.2.2] - 2026-12-18
 
 ### Fixed
@@ -33,6 +38,7 @@ All notable changes to the Quiet Agentic Design System. The format follows [Keep
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[0.2.3]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/Ombfaruk/quiet-agentic-design-system/releases/tag/v0.2.2
 [0.2.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/releases/tag/v0.2.1
 [0.2.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/releases/tag/v0.2.0

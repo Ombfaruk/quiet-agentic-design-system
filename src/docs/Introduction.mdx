@@ -1,4 +1,4 @@
-import { Meta } from '@storybook/addon-docs/blocks';
+import { Meta, Markdown } from '@storybook/addon-docs/blocks';
 import pkg from '../../package.json';
 
 <Meta title="Introduction" />
@@ -11,12 +11,12 @@ React components, icons and tokens with Figma as the source of truth. Every toke
 
 ## What's inside
 
-| Part | Count | Where |
+<Markdown>{`| Part | Count | Where |
 |---|---|---|
 | Tokens | Colours, spacing, radius, type, shadows, motion | Foundations |
 | Modes | 3 brands × 2 themes × 3 densities | Toolbar above every story |
 | Icons | 78 | Foundations / Icons |
-| Components | 30 of 86 so far | Components, grouped by Figma category |
+| Components | 30 of 86 so far | Components, grouped by Figma category |`}</Markdown>
 
 ## How this Storybook is organised
 
