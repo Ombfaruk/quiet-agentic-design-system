@@ -1,6 +1,6 @@
 {
   "name": "quiet-agentic-design-system",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Quiet Agentic Design System: tokens, icons and React components coded from Figma.",
   "private": true,
   "type": "module",
