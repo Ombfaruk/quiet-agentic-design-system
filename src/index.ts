@@ -53,4 +53,13 @@ export { Menu, MenuDivider, MenuGroupLabel, moveMenuFocus, type MenuProps, type 
 export { Popover, type PopoverProps, type PopoverSize } from './components/popover/Popover';
 export { Drawer, type DrawerProps, type DrawerSize } from './components/drawer/Drawer';
 export { CommandPalette, type CommandPaletteProps, type CommandGroup, type CommandItem, type CommandHint } from './components/command-palette/CommandPalette';
+export { NavItem, type NavItemProps, type NavItemLevel } from './components/nav-item/NavItem';
+export { NavGroupLabel, type NavGroupLabelProps } from './components/nav-group-label/NavGroupLabel';
+export { WorkspaceSwitcher, type WorkspaceSwitcherProps, type WorkspaceSwitcherSize } from './components/workspace-switcher/WorkspaceSwitcher';
+export { IconRailItem, type IconRailItemProps } from './components/icon-rail-item/IconRailItem';
+export { Tab, type TabProps, type TabLook } from './components/tab/Tab';
+export { TabBar, type TabBarProps, type TabBarItem } from './components/tab-bar/TabBar';
+export { Breadcrumb, type BreadcrumbProps, type BreadcrumbItem } from './components/breadcrumb/Breadcrumb';
+export { Pagination, type PaginationProps, type PaginationKind } from './components/pagination/Pagination';
+export { PageHeader, type PageHeaderProps, type PageHeaderKind } from './components/page-header/PageHeader';
 export { cx } from './lib/cx';

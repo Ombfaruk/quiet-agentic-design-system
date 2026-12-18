@@ -26,6 +26,7 @@ The contrast test (`src/test/contrast.test.ts`) checks every text-on-background 
 | `text/tertiary` on `overlay/bg` (menu shortcuts, group labels) | 4.7 | **3.4** |
 | `text/tertiary` on `card/footer-bg` (Command palette footer hints) | **4.5** (4.48) | **4.0** |
 | `interactive/danger-text` on `status/critical/subtle` (danger Menu item on hover) | **4.4** | 5.8 |
+| `text/tertiary` on `surface/selected` (count in a selected pill Tab) | **3.7** | **3.0** |
 
 Most failures are the **solid** badge look in dark mode: the solid fill gets lighter but `on-solid` stays white. A dark `on-solid` (e.g. neutral/950) in dark mode fixes most of them.
 
@@ -33,3 +34,5 @@ Most failures are the **solid** badge look in dark mode: the solid fill gets lig
 
 
 Containers (0.4.0) add three rows: `text/tertiary` again (menus and the command palette footer), and red danger text on its own hover fill in light mode (4.4). A slightly darker `interactive/danger-text`, or a lighter `status/critical/subtle`, in light mode fixes the last one.
+
+Navigation (0.5.0) adds one row: the tertiary count inside a selected pill Tab. The same `text/tertiary` fix covers it. Figma's inverse hover and selected fills for Nav item and Icon rail item are a solid `text/inverse` layer at 100%, which would hide the white label; code uses `text/inverse` at 10% (hover) and 15% (selected) over `surface/inverse` instead.

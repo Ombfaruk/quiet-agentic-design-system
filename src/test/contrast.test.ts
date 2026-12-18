@@ -36,6 +36,10 @@ const pairs: [fg: string, bg: string][] = [
   ['interactive/danger-text', 'status/critical/subtle'],
   ['text/secondary', 'status/info/subtle'],
   ['text/primary', 'status/info/subtle'],
+  // Navigation (Sprint 6)
+  ['text/secondary', 'surface/hover'],
+  ['text/primary', 'surface/selected'],
+  ['text/tertiary', 'surface/selected'],
   ...tones.flatMap((t): [string, string][] => [
     [`status/${t}/text`, `status/${t}/subtle`],
     [`status/${t}/text`, 'surface/sheet'],
@@ -65,6 +69,7 @@ const known: Record<string, number> = {
   'text/tertiary on overlay/bg': 3.35,
   'text/tertiary on card/footer-bg': 3.95,
   'interactive/danger-text on status/critical/subtle': 4.41,
+  'text/tertiary on surface/selected': 3.02,
   'button/primary-fg on button/primary-bg': 3.68,
   'status/info/on-solid on status/info/solid': 3.68,
   'interactive/on-danger on interactive/danger': 3.76,
