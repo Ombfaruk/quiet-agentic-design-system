@@ -20,18 +20,20 @@ React components, icons and tokens coded from Omar's Figma design system (file `
 | `scripts/build-tokens.mjs` | Builds `src/styles/tokens.css` and `tailwind-theme.css` |
 | `icons/figma-export.tsv` | The 78 icon paths from Figma; `npm run icons` rebuilds `src/icons` |
 | `src/components/<name>/` | Component, test, stories |
-| `docs/` | Contrast findings, NewPart list |
+| `docs/` | Rules, decision map, NewPart list, contrast findings |
 
-## Decision map
-| You need | Use |
-| --- | --- |
-| The main action | `Button variant="primary"` (one per view) |
-| A destructive action | `Button variant="danger"`, confirmed with `Dialog kind="confirm"` |
-| An icon-only action | `IconButton` with a `label` |
-| Text entry | `Input` with a label |
-| A status word | `Badge` |
-| Group a topic | `Card` |
-| A focused task on top of the page | `Dialog` |
+## Read next
+- `docs/rules.md`: the testable rules (values, scale, sizes, a11y).
+- `docs/decision-map.md`: which component to use for which job.
+- `docs/newpart.md`: values Figma hardcodes, kept as NewPart tokens.
+- The docs contract in each component's stories file: what it is, use for, never, checks.
+- `CHANGELOG.md`: what changed in each version.
 
 ## Checks before a PR
 `npm run check` (lint, typecheck, tests incl. axe and token contrast, build) and `npm run build-storybook`. CI runs the same.
+
+## Versions
+Semantic versioning, below 1.0.0 until all 86 Figma components are coded. Bump `package.json` and add a `CHANGELOG.md` entry in the PR; merging to `main` tags `vX.Y.Z` and publishes a GitHub Release.
+
+## Branches and commits
+One branch per change: `feat/…`, `fix/…`, `chore/…`, `docs/…`. Conventional commit messages. Every PR needs green CI before merge.
