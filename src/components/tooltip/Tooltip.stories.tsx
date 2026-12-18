@@ -6,7 +6,7 @@ const meta = {
   title: 'Components/Containers/Tooltip',
   component: Tooltip,
   args: { kind: 'plain', content: 'Archive', open: true, children: <IconButton icon="archive" label="Archive" variant="ghost" /> },
-  decorators: [(Story) => <div className="pt-80 pl-80"><Story /></div>],
+  decorators: [(Story) => <div className="pt-80"><Story /></div>],
   parameters: { docs: { description: { component: `**What it is:** a small dark label shown on hover and keyboard focus. Figma: Tooltip.
 
 **Use for:** naming icon-only buttons, showing a shortcut, explaining a metric in one or two sentences (rich).
@@ -24,16 +24,22 @@ export const Playground: Story = {};
 
 export const AllKinds: Story = {
   render: () => (
-    <div className="flex gap-80">
-      <Tooltip open content="Archive">
-        <IconButton icon="archive" label="Archive" variant="ghost" />
-      </Tooltip>
-      <Tooltip open kind="shortcut" shortcut="E" content="Archive">
-        <IconButton icon="archive" label="Archive with shortcut" variant="ghost" />
-      </Tooltip>
-      <Tooltip open kind="rich" title="Win rate" content="Deals won out of all deals closed in the last 90 days.">
-        <IconButton icon="info" label="About win rate" variant="ghost" />
-      </Tooltip>
+    <div className="flex">
+      <div className="flex w-tooltip-width-rich justify-center">
+        <Tooltip open content="Archive">
+          <IconButton icon="archive" label="Archive" variant="ghost" />
+        </Tooltip>
+      </div>
+      <div className="flex w-tooltip-width-rich justify-center">
+        <Tooltip open kind="shortcut" shortcut="E" content="Archive">
+          <IconButton icon="archive" label="Archive with shortcut" variant="ghost" />
+        </Tooltip>
+      </div>
+      <div className="flex w-tooltip-width-rich justify-center">
+        <Tooltip open kind="rich" title="Win rate" content="Deals won out of all deals closed in the last 90 days.">
+          <IconButton icon="info" label="About win rate" variant="ghost" />
+        </Tooltip>
+      </div>
     </div>
   ),
 };
