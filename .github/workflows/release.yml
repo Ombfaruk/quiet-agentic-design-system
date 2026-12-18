@@ -1,0 +1,32 @@
+name: Release
+# Tags the version in package.json and publishes a GitHub Release when it reaches main.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Backfill v0.1.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! git rev-parse -q --verify refs/tags/v0.1.0 >/dev/null; then
+            gh release create v0.1.0 --target aa4a3cd19932108d3d660d78b0367390f54286c5 --title v0.1.0 --prerelease \
+              --notes "Tokens (3 brands, 2 themes, 3 densities), 78 icons and 15 components. See CHANGELOG.md." || true
+          fi
+      - name: Tag and release the current version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V="v$(node -p "require('./package.json').version")"
+          if git rev-parse -q --verify "refs/tags/$V" >/dev/null; then echo "$V already released"; exit 0; fi
+          awk -v v="${V#v}" '$0 ~ "^## \\[" v "\\]" {f=1; next} /^## \[/ {f=0} /^\[/ {f=0} f' CHANGELOG.md > notes.md
+          PRE=""; case "$V" in v0.*) PRE="--prerelease";; esac
+          gh release create "$V" --target "$GITHUB_SHA" --title "$V" --notes-file notes.md $PRE

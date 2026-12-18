@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). Versions stay below 1.0.0 until all 86 Figma components are coded; 1.0.0 is the first complete release.
+
+## [0.2.0] - 2026-12-18
+
+### Added
+- Actions: Split button, Segmented control, Filter chip.
+- Inputs: Search, Select, Textarea, Checkbox, Radio, Switch, Choice row, Field, Slider, Choice card, Multi-value input.
+- Storybook structure: Introduction, Getting started, For AI agents, Changelog, Foundations, and Components grouped by Figma category (Base, Actions, Inputs, Containers).
+- Agent docs: `docs/rules.md` (testable values) and `docs/decision-map.md` (pick a component by job).
+- Versioning: this changelog, the version in the Storybook header, and a release workflow that tags each version on `main`.
+- NewPart token `multi-value/token-height`.
+
+## [0.1.0] - 2026-12-18
+
+### Added
+- Tokens from Figma variables, text and effect styles: 3 brands, 2 themes, 3 densities.
+- 78 icons.
+- Components: Button, Icon button, Input, Badge, Card, Dialog, Avatar, Avatar group, Icon tile, Status dot, Keycap, Divider, Spinner, Skeleton, Logo mark.
+- CI (lint, raw-value check, typecheck, tests with axe, build, Storybook build) and Storybook on GitHub Pages.
+
+### Fixed
+- Avatar group overlap tokens now carry px units.
+
+[0.2.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/releases/tag/v0.2.0
+[0.1.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/releases/tag/v0.1.0
