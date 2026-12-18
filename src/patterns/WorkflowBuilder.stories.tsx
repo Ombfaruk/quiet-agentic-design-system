@@ -38,11 +38,11 @@ function Builder() {
         <div className="flex flex-col items-center">
           <TriggerPill>Deal stage changes</TriggerPill>
           <Connector kind="add" addLabel="Add a step after the trigger" />
-          <NodeCard type="condition" name="Big deal?" summary="Deal amount is more than $50,000" selected={sel === 'Big deal?'} onSelect={() => setSel('Big deal?')} onMore={() => {}} meta="Last run 2h ago" count="1,204 runs" />
+          <NodeCard titleAs="h2" type="condition" name="Big deal?" summary="Deal amount is more than $50,000" selected={sel === 'Big deal?'} onSelect={() => setSel('Big deal?')} onMore={() => {}} meta="Last run 2h ago" count="1,204 runs" />
           <Connector kind="add" addLabel="Add a step after Big deal?" />
-          <NodeCard type="ai" name="Summarise the account" summary="Read the last 10 emails and notes, write 3 bullets for the owner" selected={sel === 'Summarise the account'} onSelect={() => setSel('Summarise the account')} onMore={() => {}} />
+          <NodeCard titleAs="h2" type="ai" name="Summarise the account" summary="Read the last 10 emails and notes, write 3 bullets for the owner" selected={sel === 'Summarise the account'} onSelect={() => setSel('Summarise the account')} onMore={() => {}} />
           <Connector kind="add" addLabel="Add a step after Summarise the account" />
-          <NodeCard type="action" name="Post to #deals-won" summary="#deals-won · “{{deal.name}} is over $50k”" error="Slack channel not found" selected={sel === 'Post to #deals-won'} onSelect={() => setSel('Post to #deals-won')} onMore={() => {}} />
+          <NodeCard titleAs="h2" type="action" name="Post to #deals-won" summary="#deals-won · “{{deal.name}} is over $50k”" error="Slack channel not found" selected={sel === 'Post to #deals-won'} onSelect={() => setSel('Post to #deals-won')} onMore={() => {}} />
         </div>
         <aside aria-label="Step settings" className="flex w-full max-w-message-width flex-col gap-12">
           <h2 className="type-title-16 text-text-primary">{sel}</h2>
