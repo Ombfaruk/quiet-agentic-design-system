@@ -22,5 +22,15 @@
 | Show a person | `Avatar`; many people `AvatarGroup` | Initials in a Badge |
 | Show a keyboard shortcut | `Keycap` | Plain text |
 | Show loading | `Spinner` for actions, `Skeleton` for content | Both at once |
+| Label a category a person adds or removes | `Tag` (`onRemove` to remove) | Badge, which is for status |
+| Show a count next to a label | `CountChip` | A Badge with a number |
+| Show an issue's priority | `PriorityIcon` | Coloured text |
+| Show a known amount done | `ProgressBar`; few equal steps `ProgressSegmented`; compact `ProgressRing` | Spinner |
+| Show a multi-step process | `Stepper` (nodes, bar or chevron); custom lists `Step` | Tabs |
+| Show a headline number | `Metric`; in its own tile `StatTile` | Plain large text |
+| Show a record's fields in a side panel | `PropertyRow` | A two-column table |
+| Show history or activity | `TimelineItem` inside an `ol` | A plain list of dates |
+| Explain an empty area | `EmptyState` (first use, no results, error) | A blank space |
+| Name the series of a chart | `LegendItem` | Coloured text |
 | Group a topic | `Card` | Nested cards |
 | Ask for focused input or confirmation | `Dialog` | A new page |

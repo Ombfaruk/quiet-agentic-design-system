@@ -2,6 +2,12 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). Versions stay below 1.0.0 until all 86 Figma components are coded; 1.0.0 is the first complete release.
 
+## [0.3.0] - 2026-12-18
+
+### Added
+- 14 Display components: Tag, Count chip, Priority icon, Progress bar, Progress segmented, Progress ring, Step, Stepper, Metric, Stat tile, Property row, Timeline item, Empty state, Legend item. Each has tests with axe and a Storybook page under Components/Display.
+- NewPart tokens `property-row/label-width` (120) and `progress/width` (240).
+
 ## [0.2.3] - 2026-12-18
 
 ### Fixed
@@ -38,6 +44,7 @@ All notable changes to the Quiet Agentic Design System. The format follows [Keep
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[0.3.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.2.3...v0.3.0
 [0.2.3]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/Ombfaruk/quiet-agentic-design-system/releases/tag/v0.2.2
 [0.2.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/releases/tag/v0.2.1
