@@ -71,3 +71,14 @@ Notes:
 - Drawer is full height in code; Figma shows a 640 high frame. Its left corners use radius 16, the right corners are square.
 - System bar action is underlined text so it reads as a link on every tone; Figma shows plain medium text.
 - Menu group label and divider are exported as MenuGroupLabel and MenuDivider.
+
+## Added in Sprint 6 (Navigation)
+
+| Token | Value | Used by | Why it is NewPart |
+|---|---|---|---|
+| nav/width | 232 | Sidebar width in stories and patterns (Nav item fills its parent) | Fixed frame width in Figma |
+
+Notes:
+- Nav item, Icon rail item and Workspace switcher use `text/inverse` at 10% (hover) and 15% (selected) over `surface/inverse`. Figma stacks a solid `text/inverse` fill at 100%, which hides the label; see contrast-findings.md.
+- Tab and Tab bar are separate exports. Tab bar adds the tablist role, arrow keys, Home and End, and aria-controls when you pass idBase.
+- Pagination range has no page-number links on purpose; Figma shows only previous and next.

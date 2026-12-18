@@ -35,6 +35,14 @@
 | Group a topic | `Card` | Nested cards |
 | Ask for focused input or confirmation | `Dialog` | A new page |
 | Show one record without leaving a list | `Drawer` | A Dialog with a long form; a drawer inside a drawer |
+| Link to a page from the sidebar | `NavItem` (level 1 for a child page) | Button; a third level of nesting |
+| Name a group of sidebar links | `NavGroupLabel` | A page heading; a label over one item |
+| Switch workspace or team | `WorkspaceSwitcher` as a `Menu` trigger | The account menu; a Select |
+| Switch between the main areas of an app | `IconRailItem` in a narrow rail | Icons nobody knows without a label |
+| Switch sections of one page | `TabBar` (underline; pill inside a panel) | NavItem; Segmented control for a setting |
+| Show where a record sits and go back up | `Breadcrumb` (two or three levels) | A fourth crumb repeating the title |
+| Move through pages of rows or slides | `Pagination` (range for tables, dots for slides) | Numbered page links for data tables |
+| Start a page with title, facts and actions | `PageHeader` (record, or tool for a 48 bar) | Two page headers; filters in the header |
 | Quick settings next to a button (filters, snooze) | `Popover` | A Dialog; a popover inside a popover |
 | Row or page actions behind a More button | `Menu` + `MenuItem` (danger last, after `MenuDivider`) | A row of many buttons |
 | Jump to any record or run a command from the keyboard | `CommandPalette` inside `Dialog` | The only way to reach a feature |

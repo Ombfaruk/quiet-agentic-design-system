@@ -228,6 +228,7 @@
   --spacing-drawer-width-lg: var(--drawer-width-lg);
   --spacing-command-palette-width: var(--command-palette-width);
   --spacing-command-palette-search-height: var(--command-palette-search-height);
+  --spacing-nav-width: var(--nav-width);
   --spacing-input-height: var(--input-height);
   --spacing-input-pad-x: var(--input-pad-x);
   --spacing-card-pad: var(--card-pad);

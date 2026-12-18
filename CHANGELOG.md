@@ -2,6 +2,13 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). Versions stay below 1.0.0 until all 86 Figma components are coded; 1.0.0 is the first complete release.
 
+## [0.5.0] - 2026-12-18
+
+### Added
+- 9 Navigation components: Nav item, Nav group label, Workspace switcher, Icon rail item, Tab, Tab bar, Breadcrumb, Pagination, Page header. Each has tests with axe and a Storybook page under Components/Navigation.
+- Tab bar handles arrow keys, Home and End, skips disabled tabs and links tabs to their panels through idBase.
+- NewPart token `nav/width` (232).
+
 ## [0.4.1] - 2026-12-18
 
 ### Fixed
@@ -61,6 +68,7 @@ All notable changes to the Quiet Agentic Design System. The format follows [Keep
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[0.5.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.4.1...v0.5.0
 [0.4.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.3.1...v0.4.0
 [0.3.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.3.0...v0.3.1
