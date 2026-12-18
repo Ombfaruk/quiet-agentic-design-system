@@ -38,3 +38,17 @@ Notes:
 - Search `soft` look: Figma doesn't bind its fill; code uses `surface/muted` with no border.
 - Select, Checkbox, Radio, Switch and Slider are built on native elements (no extra packages). Select's "open" state is the platform's own list.
 - Segmented control track padding is 2 in code (Figma 3 is off the scale).
+
+## Added in Sprint 4 (Display)
+
+| Token | Value | Used by | Note |
+|---|---|---|---|
+| property-row/label-width | 120 | Property row, inline layout | Fixed label column in Figma, not a variable |
+| progress/width | 240 | Progress bar, Progress segmented | Figma frame width; code fills its parent up to this |
+
+Notes:
+- Tag height uses `badge/height-md` (22).
+- Step current node: Figma border 1.5; code uses 2 (Tailwind has no 1.5 border).
+- Priority icon and Progress ring are drawn as SVG; their bar sizes and stroke widths (2, 2.5, 3.5) are SVG geometry, not tokens.
+- Metric down arrow: Figma uses arrow-right; code turns arrow-up-right by 90 degrees so up and down match.
+- Bar radii that equal half the height (progress tracks, segments, step nodes) use `rounded-full`.
