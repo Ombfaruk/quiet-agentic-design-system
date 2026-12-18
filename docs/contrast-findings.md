@@ -17,6 +17,14 @@ The contrast test (`src/test/contrast.test.ts`) checks every text-on-background 
 | `status/violet/on-solid` on `status/violet/solid` | 5.7 | **4.2** |
 | `status/indigo/on-solid` on `status/indigo/solid` | 6.3 | **4.5** (4.47) |
 | `text/tertiary` on `surface/sheet` | 4.7 | **3.7** |
+| `text/tertiary` on `surface/canvas` | **4.3** | **4.0** |
+| `text/tertiary` on `tile/bg` (Stat tile tinted meta) | **4.0** | **3.4** |
+| `text/tertiary` on `card/bg` | 4.7 | **3.7** |
+| `text/tertiary` on `surface/hover` (Property row label on hover) | **4.0** | **3.0** |
+| `interactive/on-primary` on `interactive/primary` | 5.2 (blue) | **3.7** (blue only) |
 | `button/primary-fg` on `button/primary-bg` | 5.2 (blue) | **3.7** (blue only) |
 
 Most failures are the **solid** badge look in dark mode: the solid fill gets lighter but `on-solid` stays white. A dark `on-solid` (e.g. neutral/950) in dark mode fixes most of them.
+
+`text/tertiary` (neutral/500) passes only on `surface/sheet` in light mode. Display components use it for meta lines, times, legend values and step labels, so on the canvas, a tinted tile or a hovered row it falls just under 4.5:1. Moving `text/tertiary` one step darker (neutral/600) in Figma fixes all of these rows. Storybook's Accessibility tab shows these as color-contrast results until then.
+
