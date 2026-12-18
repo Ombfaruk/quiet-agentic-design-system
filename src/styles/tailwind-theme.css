@@ -207,6 +207,14 @@
   --spacing-overlay-width-sm: var(--overlay-width-sm);
   --spacing-overlay-width-md: var(--overlay-width-md);
   --spacing-overlay-width-lg: var(--overlay-width-lg);
+  --spacing-skeleton-width-line: var(--skeleton-width-line);
+  --spacing-skeleton-width-line-short: var(--skeleton-width-line-short);
+  --spacing-skeleton-width-title: var(--skeleton-width-title);
+  --spacing-skeleton-width-block: var(--skeleton-width-block);
+  --spacing-skeleton-height-block: var(--skeleton-height-block);
+  --spacing-avatar-group-overlap-20: var(--avatar-group-overlap-20);
+  --spacing-avatar-group-overlap-24: var(--avatar-group-overlap-24);
+  --spacing-avatar-group-overlap-32: var(--avatar-group-overlap-32);
   --spacing-input-height: var(--input-height);
   --spacing-input-pad-x: var(--input-pad-x);
   --spacing-card-pad: var(--card-pad);
