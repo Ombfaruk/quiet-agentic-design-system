@@ -12,7 +12,7 @@ const people = [
 ];
 
 const meta = {
-  title: 'Components/Avatar group',
+  title: 'Components/Base/Avatar group',
   component: AvatarGroup,
   args: { people, max: 3, size: 24, label: 'Assignees' },
   parameters: {

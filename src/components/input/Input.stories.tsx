@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Input } from './Input';
 
 const meta = {
-  title: 'Components/Input',
+  title: 'Components/Inputs/Input',
   component: Input,
   args: { placeholder: 'Search projects', 'aria-label': 'Search projects', size: 'md' },
   parameters: {

@@ -4,7 +4,7 @@ import { LogoMark, logoMarkSizes, type LogoMarkSize } from './LogoMark';
 const sizes = Object.keys(logoMarkSizes).map(Number) as LogoMarkSize[];
 
 const meta = {
-  title: 'Components/Logo mark',
+  title: 'Components/Base/Logo mark',
   component: LogoMark,
   args: { children: 'A', size: 24, look: 'solid', label: 'Acme' },
   parameters: {

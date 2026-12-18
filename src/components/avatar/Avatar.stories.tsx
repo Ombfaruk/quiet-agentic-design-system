@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Avatar, avatarSizes, avatarTones, type AvatarSize, type AvatarTone } from './Avatar';
 
 const meta = {
-  title: 'Components/Avatar',
+  title: 'Components/Base/Avatar',
   component: Avatar,
   args: { initials: 'OA', name: 'Omar Faruk', tone: 'neutral', size: 32 },
   parameters: {

@@ -27,3 +27,14 @@ Values the Figma components use that are **not Figma variables yet**. They live 
 Open questions for Figma:
 - Divider: the labelled default variant uses border/subtle lines while the plain default uses border/default. Code uses the chosen style for both.
 - Logo mark size 20 and Spinner size 20 weren't fully specified; code uses Label/11 Medium and a 2px stroke.
+
+## Added in Sprint 3 (Actions + Inputs)
+
+| Token | Value | Used by | Note |
+|---|---|---|---|
+| multi-value/token-height | 22 | Multi-value input tokens | Off the spacing scale in Figma |
+
+Notes:
+- Search `soft` look: Figma doesn't bind its fill; code uses `surface/muted` with no border.
+- Select, Checkbox, Radio, Switch and Slider are built on native elements (no extra packages). Select's "open" state is the platform's own list.
+- Segmented control track padding is 2 in code (Figma 3 is off the scale).

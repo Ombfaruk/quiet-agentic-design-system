@@ -4,7 +4,7 @@ import { Button } from '../button/Button';
 import { Input } from '../input/Input';
 
 const meta = {
-  title: 'Components/Dialog',
+  title: 'Components/Containers/Dialog',
   component: Dialog,
   args: {
     title: 'Invite teammates',

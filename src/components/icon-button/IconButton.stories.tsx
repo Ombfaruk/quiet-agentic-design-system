@@ -6,7 +6,7 @@ const variants: IconButtonVariant[] = ['primary', 'secondary', 'soft', 'ghost', 
 const sizes: ButtonSize[] = ['xs', 'sm', 'md', 'lg', 'xl'];
 
 const meta = {
-  title: 'Components/Icon button',
+  title: 'Components/Actions/Icon button',
   component: IconButton,
   args: { icon: 'settings', label: 'Settings', variant: 'ghost', size: 'md' },
   parameters: {

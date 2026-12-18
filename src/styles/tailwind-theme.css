@@ -215,6 +215,7 @@
   --spacing-avatar-group-overlap-20: var(--avatar-group-overlap-20);
   --spacing-avatar-group-overlap-24: var(--avatar-group-overlap-24);
   --spacing-avatar-group-overlap-32: var(--avatar-group-overlap-32);
+  --spacing-multi-value-token-height: var(--multi-value-token-height);
   --spacing-input-height: var(--input-height);
   --spacing-input-pad-x: var(--input-pad-x);
   --spacing-card-pad: var(--card-pad);

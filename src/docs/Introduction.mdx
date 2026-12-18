@@ -1,0 +1,31 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import pkg from '../../package.json';
+
+<Meta title="Introduction" />
+
+# Quiet Agentic Design System
+
+<p className="type-body-14-regular text-text-secondary">Version {pkg.version} · coded from Omar's Figma design system · built so people and AI agents can use it the same way.</p>
+
+React components, icons and tokens with Figma as the source of truth. Every token, prop and option is named as it is in Figma, so a design and its code read the same.
+
+## What's inside
+
+| Part | Count | Where |
+|---|---|---|
+| Tokens | Colours, spacing, radius, type, shadows, motion | Foundations |
+| Modes | 3 brands × 2 themes × 3 densities | Toolbar above every story |
+| Icons | 78 | Foundations / Icons |
+| Components | 30 of 86 so far | Components, grouped by Figma category |
+
+## How this Storybook is organised
+
+- **Getting started:** install, styles, modes and a first component.
+- **For AI agents:** the rules, decision map and contracts an agent reads before it builds a screen.
+- **Changelog:** what changed in each version.
+- **Foundations:** tokens and icons.
+- **Components:** Base, Actions, Inputs, Display, Containers, Navigation, Data, AI and Workflow, in Figma's order. Each component has a Docs page (what it is, use for, never, checks, props table with controls) and stories for every variant and state.
+
+## Quality bar
+
+Every component ships with behaviour tests, an axe accessibility check (also live in the Accessibility panel here), a contrast test on its tokens, and a lint that refuses raw colours, pixels and arbitrary values. CI runs all of it on every pull request.

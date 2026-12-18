@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Skeleton, skeletonShapes, type SkeletonShape } from './Skeleton';
 
 const meta = {
-  title: 'Components/Skeleton',
+  title: 'Components/Base/Skeleton',
   component: Skeleton,
   args: { shape: 'line', animated: true },
   parameters: {

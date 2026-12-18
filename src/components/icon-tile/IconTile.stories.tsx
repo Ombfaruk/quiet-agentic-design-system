@@ -3,7 +3,7 @@ import { iconNames } from '../../icons';
 import { IconTile, iconTileSizes, iconTileTones, type IconTileSize, type IconTileTone } from './IconTile';
 
 const meta = {
-  title: 'Components/Icon tile',
+  title: 'Components/Base/Icon tile',
   component: IconTile,
   args: { icon: 'folder', tone: 'info', size: 32 },
   argTypes: { icon: { control: 'select', options: iconNames } },

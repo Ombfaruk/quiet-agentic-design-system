@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { StatusDot, statusDotTones, type StatusDotTone } from './StatusDot';
 
 const meta = {
-  title: 'Components/Status dot',
+  title: 'Components/Base/Status dot',
   component: StatusDot,
   args: { tone: 'success', size: 8, label: 'Online' },
   parameters: {
