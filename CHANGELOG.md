@@ -2,6 +2,11 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). Versions stay below 1.0.0 until all 86 Figma components are coded; 1.0.0 is the first complete release.
 
+## [0.2.1] - 2026-12-18
+
+### Fixed
+- Storybook sidebar now follows the set order (Introduction first, then Foundations and Components by Figma category). Storybook 11 reads sorting from `main.ts`.
+
 ## [0.2.0] - 2026-12-18
 
 ### Added
@@ -23,5 +28,6 @@ All notable changes to the Quiet Agentic Design System. The format follows [Keep
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[0.2.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/releases/tag/v0.2.1
 [0.2.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/releases/tag/v0.2.0
 [0.1.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/releases/tag/v0.1.0
