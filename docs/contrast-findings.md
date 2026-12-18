@@ -23,8 +23,13 @@ The contrast test (`src/test/contrast.test.ts`) checks every text-on-background 
 | `text/tertiary` on `surface/hover` (Property row label on hover) | **4.0** | **3.0** |
 | `interactive/on-primary` on `interactive/primary` | 5.2 (blue) | **3.7** (blue only) |
 | `button/primary-fg` on `button/primary-bg` | 5.2 (blue) | **3.7** (blue only) |
+| `text/tertiary` on `overlay/bg` (menu shortcuts, group labels) | 4.7 | **3.4** |
+| `text/tertiary` on `card/footer-bg` (Command palette footer hints) | **4.5** (4.48) | **4.0** |
+| `interactive/danger-text` on `status/critical/subtle` (danger Menu item on hover) | **4.4** | 5.8 |
 
 Most failures are the **solid** badge look in dark mode: the solid fill gets lighter but `on-solid` stays white. A dark `on-solid` (e.g. neutral/950) in dark mode fixes most of them.
 
 `text/tertiary` (neutral/500) passes only on `surface/sheet` in light mode. Display components use it for meta lines, times, legend values and step labels, so on the canvas, a tinted tile or a hovered row it falls just under 4.5:1. Moving `text/tertiary` one step darker (neutral/600) in Figma fixes all of these rows. Storybook's Accessibility tab shows these as color-contrast results until then.
 
+
+Containers (0.4.0) add three rows: `text/tertiary` again (menus and the command palette footer), and red danger text on its own hover fill in light mode (4.4). A slightly darker `interactive/danger-text`, or a lighter `status/critical/subtle`, in light mode fixes the last one.
