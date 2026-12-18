@@ -62,4 +62,13 @@ export { TabBar, type TabBarProps, type TabBarItem } from './components/tab-bar/
 export { Breadcrumb, type BreadcrumbProps, type BreadcrumbItem } from './components/breadcrumb/Breadcrumb';
 export { Pagination, type PaginationProps, type PaginationKind } from './components/pagination/Pagination';
 export { PageHeader, type PageHeaderProps, type PageHeaderKind } from './components/page-header/PageHeader';
+export { Table, type TableProps } from './components/table/Table';
+export { TableHeaderCell, type TableHeaderCellProps, type TableSort, type TableAlign } from './components/table-header-cell/TableHeaderCell';
+export { TableCell, type TableCellProps, type TableCellKind } from './components/table-cell/TableCell';
+export { TableRow, type TableRowProps } from './components/table-row/TableRow';
+export { ListRow, type ListRowProps, type ListRowSize } from './components/list-row/ListRow';
+export { GroupHeader, type GroupHeaderProps, type GroupHeaderLook } from './components/group-header/GroupHeader';
+export { KanbanCard, type KanbanCardProps } from './components/kanban-card/KanbanCard';
+export { KanbanColumn, type KanbanColumnProps, type KanbanColumnTone } from './components/kanban-column/KanbanColumn';
+export { FileRow, type FileRowProps, type FileRowLayout, type FileRowState, type FileTypeTone } from './components/file-row/FileRow';
 export { cx } from './lib/cx';

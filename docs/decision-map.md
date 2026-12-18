@@ -43,6 +43,11 @@
 | Show where a record sits and go back up | `Breadcrumb` (two or three levels) | A fourth crumb repeating the title |
 | Move through pages of rows or slides | `Pagination` (range for tables, dots for slides) | Numbered page links for data tables |
 | Start a page with title, facts and actions | `PageHeader` (record, or tool for a 48 bar) | Two page headers; filters in the header |
+| Show records people compare, sort and select | `Table` + `TableHeaderCell` + `TableRow` + `TableCell` | A list of cards; a table for layout |
+| Show a simple list of mail, people or results | `ListRow` (md with meta, sm dense) | A Table when nobody compares columns |
+| Open and close a group of rows | `GroupHeader` (plain in lists, tinted between groups) | Nested groups; a page heading |
+| Show work moving through stages | `KanbanColumn` with `KanbanCard`s | More than six columns; buttons inside cards |
+| Show an attached or uploading file | `FileRow` (row in lists, chip in a composer) | A thumbnail and a type tile together |
 | Quick settings next to a button (filters, snooze) | `Popover` | A Dialog; a popover inside a popover |
 | Row or page actions behind a More button | `Menu` + `MenuItem` (danger last, after `MenuDivider`) | A row of many buttons |
 | Jump to any record or run a command from the keyboard | `CommandPalette` inside `Dialog` | The only way to reach a feature |

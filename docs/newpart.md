@@ -82,3 +82,16 @@ Notes:
 - Nav item, Icon rail item and Workspace switcher use `text/inverse` at 10% (hover) and 15% (selected) over `surface/inverse`. Figma stacks a solid `text/inverse` fill at 100%, which hides the label; see contrast-findings.md.
 - Tab and Tab bar are separate exports. Tab bar adds the tablist role, arrow keys, Home and End, and aria-controls when you pass idBase.
 - Pagination range has no page-number links on purpose; Figma shows only previous and next.
+
+## Added in Sprint 7 (Data)
+
+| Token | Value | Used by | Why it is NewPart |
+|---|---|---|---|
+| kanban/column-width | 288 | Kanban column | Fixed frame width in Figma |
+| file-chip/width | 240 | File row (chip) | Fixed frame width in Figma |
+
+Notes:
+- Table is a small helper with no Figma node of its own: a labelled HTML table. Hover and selected colours sit on Table row, so cells stay transparent.
+- Table cell and List row heights follow the density tokens `row/table` and `row/list`.
+- File row picks the tile colour from the extension (PDF red, DOC blue, XLS green, images violet); Figma shows PDF only.
+- Kanban card dragging uses a 2 degree tilt and the large elevation, as in Figma. Drag and drop itself is up to the app.
