@@ -19,6 +19,11 @@ describe('NodeCard', () => {
     expect(onSelect).toHaveBeenCalledOnce();
   });
 
+  it('uses the heading level it is given', () => {
+    render(<NodeCard type="delay" name="Wait 2 days" titleAs="h2" />);
+    expect(screen.getByRole('heading', { level: 2, name: 'Wait 2 days' })).toBeInTheDocument();
+  });
+
   it('shows the error state', () => {
     render(<NodeCard type="action" name="Send Slack message" error="Slack channel not found" selected />);
     expect(screen.getByRole('article')).toHaveAttribute('data-state', 'error');

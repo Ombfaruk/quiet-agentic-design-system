@@ -27,6 +27,8 @@ export interface NodeCardProps extends HTMLAttributes<HTMLElement> {
   meta?: ReactNode;
   /** Figma: Show footer + Count, e.g. "1,204 runs". */
   count?: ReactNode;
+  /** Heading level of the name. Use the next level under the page's own heading. */
+  titleAs?: 'h2' | 'h3' | 'h4';
 }
 
 const types: Record<NodeType, { icon: IconName; tone: IconTileTone; label: string }> = {
@@ -39,7 +41,7 @@ const types: Record<NodeType, { icon: IconName; tone: IconTileTone; label: strin
 
 /** Figma: Node card. One step on a workflow canvas: trigger, action, AI step, condition or delay. */
 export const NodeCard = forwardRef<HTMLElement, NodeCardProps>(function NodeCard(
-  { type, name, summary, children, error, selected = false, onSelect, onMore, meta, count, className, ...rest },
+  { type, name, summary, children, error, selected = false, onSelect, onMore, meta, count, titleAs: Title = 'h3', className, ...rest },
   ref,
 ) {
   const id = useId();
@@ -61,7 +63,7 @@ export const NodeCard = forwardRef<HTMLElement, NodeCardProps>(function NodeCard
         <IconTile icon={t.icon} tone={t.tone} size={32} />
         <div className="flex min-w-0 flex-1 flex-col">
           <span className="type-label-11-medium text-text-tertiary">{t.label}</span>
-          <h3 id={id} className="truncate type-body-13-semibold text-text-primary">
+          <Title id={id} className="truncate type-body-13-semibold text-text-primary">
             {onSelect ? (
               <button type="button" aria-pressed={selected} onClick={onSelect} className="text-left outline-none cursor-pointer after:absolute after:inset-0 after:rounded-12 focus-visible:after:shadow-focus-default">
                 {name}
@@ -69,7 +71,7 @@ export const NodeCard = forwardRef<HTMLElement, NodeCardProps>(function NodeCard
             ) : (
               name
             )}
-          </h3>
+          </Title>
         </div>
         {onMore && <IconButton icon="more" label="Step actions" variant="ghost" size="xs" onClick={onMore} aria-haspopup="menu" className="relative z-10" />}
       </div>
