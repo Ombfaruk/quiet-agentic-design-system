@@ -2,6 +2,13 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). Versions stay below 1.0.0 until all 86 Figma components are coded; 1.0.0 is the first complete release.
 
+## [0.4.0] - 2026-12-18
+
+### Added
+- 9 Containers components: Callout, System bar, Toast, Tooltip, Menu item, Menu (with MenuDivider and MenuGroupLabel), Popover, Drawer, Command palette. Each has tests with axe and a Storybook page under Components/Containers. Card and Dialog shipped earlier, so the Containers page is now complete.
+- Menu and Popover handle their own open state from a trigger: aria-expanded, arrow keys, Escape, outside click and focus return.
+- NewPart tokens for overlay widths (tooltip, toast, menu, popover, drawer, command palette), `tooltip/height` and `command-palette/search-height`.
+
 ## [0.3.1] - 2026-12-18
 
 ### Fixed
@@ -49,6 +56,7 @@ All notable changes to the Quiet Agentic Design System. The format follows [Keep
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[0.4.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.3.1...v0.4.0
 [0.3.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.2.3...v0.3.0
 [0.2.3]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.2.2...v0.2.3
