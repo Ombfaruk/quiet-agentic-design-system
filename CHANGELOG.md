@@ -2,6 +2,12 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). Versions stay below 1.0.0 until all 86 Figma components are coded; 1.0.0 is the first complete release.
 
+## [0.7.1] - 2026-12-18
+
+### Fixed
+- Source chip: the link's name now includes its visible number and domain, so voice control users can say what they see (axe label-content-name-mismatch).
+- Plan and File row: the progress bar now fills the available width, as in Figma. Progress bar has a new `fill` prop for this.
+
 ## [0.7.0] - 2026-12-18
 
 ### Added
@@ -82,6 +88,7 @@ All notable changes to the Quiet Agentic Design System. The format follows [Keep
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[0.7.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.7.0...v0.7.1
 [0.7.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.4.1...v0.5.0

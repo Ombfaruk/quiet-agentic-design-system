@@ -33,7 +33,7 @@ export const Plan = forwardRef<HTMLDivElement, PlanProps>(function Plan(
             <span className="truncate type-body-14-semibold text-text-primary">{title}</span>
             <span className="shrink-0 type-caption-12-medium text-text-tertiary">{done} of {total}</span>
           </div>
-          <ProgressBar value={value} size="sm" label={`${done} of ${total} steps done`} />
+          <ProgressBar value={value} size="sm" label={`${done} of ${total} steps done`} fill />
         </div>
         <button
           type="button"

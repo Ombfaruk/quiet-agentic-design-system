@@ -14,7 +14,7 @@ describe('AIMessage', () => {
     );
     expect(screen.getByRole('article', { name: 'Assistant' })).toHaveTextContent('planned 6 steps');
     expect(screen.getByText('3 renewals are at risk.')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Source 1: crm' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /^Source\s*1\s*:\s*crm$/ })).toBeInTheDocument();
     expect(screen.getByRole('group', { name: 'Message actions' })).toBeInTheDocument();
   });
 

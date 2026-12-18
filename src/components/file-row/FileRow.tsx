@@ -77,7 +77,7 @@ export const FileRow = forwardRef<HTMLDivElement, FileRowProps>(function FileRow
       </span>
       <div className={cx('flex min-w-0 flex-1 flex-col', !chip && 'gap-4')}>
         <span className={cx('truncate text-text-primary', chip ? 'type-caption-12-medium' : 'type-body-13-medium')}>{name}</span>
-        {state === 'uploading' && !chip && <ProgressBar value={progress} size="sm" label={`Uploading ${name}`} />}
+        {state === 'uploading' && !chip && <ProgressBar value={progress} size="sm" label={`Uploading ${name}`} fill />}
         {meta && (
           <span className={cx('truncate type-caption-12-regular', failed ? 'text-status-critical-text' : 'text-text-tertiary')}>
             {state === 'uploading' && chip ? `Uploading… ${progress}%` : meta}
