@@ -1,6 +1,19 @@
 # Changelog
 
-All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). Versions stay below 1.0.0 until all 86 Figma components are coded; 1.0.0 is the first complete release.
+All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). 1.0.0 is the first release with all 86 Figma components coded.
+
+## [1.0.0] - 2026-12-18
+
+All 86 Figma components are now coded. This is the first complete release.
+
+### Added
+- 6 Workflow components: Trigger pill, Combinator, Condition row, Condition block, Node card, Connector. Each has tests with axe and a Storybook page under Components/Workflow.
+- Patterns/Workflow builder: a tool Page header and a vertical flow of Node cards with Connectors and the selected step's rules.
+- NewPart token `node-card/width` (320).
+
+### Changed
+- Versioning policy: from here on, breaking prop changes bump the major version (see AGENTS.md).
+- package-lock.json now carries the package version.
 
 ## [0.7.1] - 2026-12-18
 
@@ -88,6 +101,7 @@ All notable changes to the Quiet Agentic Design System. The format follows [Keep
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[1.0.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.7.1...v1.0.0
 [0.7.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.7.0...v0.7.1
 [0.7.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.5.0...v0.6.0
