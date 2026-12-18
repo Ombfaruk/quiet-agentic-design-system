@@ -20,6 +20,7 @@ React components, icons and tokens coded from Omar's Figma design system (file `
 | `scripts/build-tokens.mjs` | Builds `src/styles/tokens.css` and `tailwind-theme.css` |
 | `icons/figma-export.tsv` | The 78 icon paths from Figma; `npm run icons` rebuilds `src/icons` |
 | `src/components/<name>/` | Component, test, stories |
+| `src/patterns/` | Storybook pages that show components working together (e.g. Agent chat). Copy these when building a screen |
 | `docs/` | Rules, decision map, NewPart list, contrast findings |
 
 ## Read next

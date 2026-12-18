@@ -2,6 +2,13 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). Versions stay below 1.0.0 until all 86 Figma components are coded; 1.0.0 is the first complete release.
 
+## [0.7.0] - 2026-12-18
+
+### Added
+- 10 AI components: Message actions, Source chip, User message, AI message, Reasoning step, Plan, Suggestion row, Prompt chip, Artifact card, Composer. Each has tests with axe and a Storybook page under Components/AI.
+- First Patterns page, Patterns/Agent chat: one full agent turn and an empty start page built only from library components.
+- NewPart tokens for message, composer, artifact card and prompt chip widths, and `composer/max-height`.
+
 ## [0.6.0] - 2026-12-18
 
 ### Added
@@ -75,6 +82,7 @@ All notable changes to the Quiet Agentic Design System. The format follows [Keep
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[0.7.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.4.1...v0.5.0
 [0.4.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.4.0...v0.4.1

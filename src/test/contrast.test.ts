@@ -49,6 +49,10 @@ const pairs: [fg: string, bg: string][] = [
   ['text/tertiary', 'status/info/subtle'],
   ['text/tertiary', 'status/warning/subtle'],
   ['text/tertiary', 'status/success/subtle'],
+  // AI (Sprint 8)
+  ['text/primary', 'status/critical/subtle'],
+  ['text/secondary', 'surface/muted-strong'],
+  ['status/critical/text', 'surface/sheet'],
   ...tones.flatMap((t): [string, string][] => [
     [`status/${t}/text`, `status/${t}/subtle`],
     [`status/${t}/text`, 'surface/sheet'],

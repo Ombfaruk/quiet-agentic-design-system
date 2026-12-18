@@ -231,6 +231,12 @@
   --spacing-nav-width: var(--nav-width);
   --spacing-kanban-column-width: var(--kanban-column-width);
   --spacing-file-chip-width: var(--file-chip-width);
+  --spacing-message-bubble-max-width: var(--message-bubble-max-width);
+  --spacing-message-width: var(--message-width);
+  --spacing-composer-max-width: var(--composer-max-width);
+  --spacing-artifact-card-width: var(--artifact-card-width);
+  --spacing-prompt-chip-width: var(--prompt-chip-width);
+  --spacing-composer-max-height: var(--composer-max-height);
   --spacing-input-height: var(--input-height);
   --spacing-input-pad-x: var(--input-pad-x);
   --spacing-card-pad: var(--card-pad);
