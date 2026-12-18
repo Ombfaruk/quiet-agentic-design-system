@@ -1,0 +1,13 @@
+/* Library stylesheet: Tailwind (tokens only) + generated design tokens. */
+@import 'tailwindcss';
+@import './tailwind-theme.css';
+@import './tokens.css';
+@source '../';
+
+@layer base {
+  body {
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+  }
+}
