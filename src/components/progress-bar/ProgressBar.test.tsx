@@ -22,3 +22,11 @@ describe('ProgressBar', () => {
     expect(await axeViolations(container)).toEqual([]);
   });
 });
+
+describe('ProgressBar fill', () => {
+  it('stretches to its parent when fill is set', () => {
+    render(<ProgressBar label="Steps" value={50} fill />);
+    expect(screen.getByRole('progressbar')).toHaveClass('w-full');
+    expect(screen.getByRole('progressbar')).not.toHaveClass('w-progress-width');
+  });
+});

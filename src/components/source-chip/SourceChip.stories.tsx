@@ -12,7 +12,7 @@ const meta = {
 
 **Never:** show sources the answer didn't use; show the full URL; number sources in a different order from the text.
 
-**Checks:** a link named "Source 1: gartner.com". Open external sources in the same tab unless the person is mid-task.` } },
+**Checks:** a link whose name comes from its visible text with a hidden "Source" before it ("Source 1: gartner.com"), so voice users can say what they see. Open external sources in the same tab unless the person is mid-task.` } },
   },
 } satisfies Meta<typeof SourceChip>;
 export default meta;
