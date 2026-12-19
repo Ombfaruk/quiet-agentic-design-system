@@ -2,6 +2,11 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). 1.0.0 is the first release with all 86 Figma components coded.
 
+## [1.3.2] - 2026-12-19
+
+### Fixed
+- Showcase shows the context meter card on its own, not inside another card.
+
 ## [1.3.1] - 2026-12-19
 
 ### Fixed
