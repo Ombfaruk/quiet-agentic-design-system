@@ -2,6 +2,13 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). 1.0.0 is the first release with all 86 Figma components coded.
 
+## [1.1.0] - 2026-12-19
+
+### Added
+- Docs that AI tools can read from the Storybook site: `llms.txt` (index), `llms-full.txt` (all docs in one file), `components.json` (manifest of every component with its import line, Figma name, props and contract) and one markdown page per component and doc under `md/`.
+- `scripts/build-ai-docs.mjs` builds them from AGENTS.md, `docs/*.md`, each story's contract and each component's props. `npm run build-storybook` runs it. A test fails if a component page misses What it is, Use for, Never or Checks.
+- "For AI agents" page lists the new files.
+
 ## [1.0.3] - 2026-12-19
 
 ### Changed

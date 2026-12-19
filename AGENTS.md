@@ -23,6 +23,9 @@ React components, icons and tokens coded from Omar's Figma design system (file `
 | `src/patterns/` | Storybook pages that show components working together (e.g. Agent chat). Copy these when building a screen |
 | `docs/` | Rules, decision map, NewPart list, contrast findings |
 
+## Docs for tools outside the repo
+`npm run build-storybook` also writes `llms.txt`, `llms-full.txt`, `components.json` and `md/` pages into the Storybook site (`scripts/build-ai-docs.mjs`). They come from this file, `docs/*.md` and each story's contract, so keep the contract labels exact: `What it is`, `Use for`, `Never`, `Checks`. A test fails if a component page misses one.
+
 ## Read next
 - `docs/rules.md`: the testable rules (values, scale, sizes, a11y).
 - `docs/decision-map.md`: which component to use for which job.

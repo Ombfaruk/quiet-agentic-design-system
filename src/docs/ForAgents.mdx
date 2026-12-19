@@ -19,6 +19,20 @@ This design system is written to be read by an agent before it designs or codes 
 | \`docs/newpart.md\` | Values Figma hardcodes, kept as labelled NewPart tokens |
 | \`tokens/tokens.json\` | Every token with its Figma name |`}</Markdown>
 
+## Read it from outside the repo
+
+Tools that read the web get the same docs as plain files from this site. They are built from the repo on every release, so they always match the code.
+
+<Markdown>{`| File | What it holds |
+|---|---|
+| [\`llms.txt\`](./llms.txt) | Short index: what this is and a link to every doc and component page |
+| [\`llms-full.txt\`](./llms-full.txt) | Every rule, the decision map and every component contract in one file |
+| [\`components.json\`](./components.json) | Manifest: each component's name, import line, Figma name, props, use for, never and checks |
+| \`md/components/<name>.md\` | One markdown page per component, e.g. [\`md/components/button.md\`](./md/components/button.md) |
+| \`md/agents.md\`, \`md/rules.md\`, \`md/decision-map.md\` | The repo docs as plain markdown |`}</Markdown>
+
+Point an agent at \`llms.txt\` first. It links everything else.
+
 The checks are real: CI fails on raw values, axe violations, failed contrast and type errors, so an agent's pull request is held to the same bar as a person's.
 
 ---
