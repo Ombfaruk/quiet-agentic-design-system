@@ -2,6 +2,11 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). 1.0.0 is the first release with all 86 Figma components coded.
 
+## [1.0.3] - 2026-12-19
+
+### Changed
+- Reverted 1.0.2 at Omar's request, in Figma and in code. `text/tertiary` is neutral/500 again in both modes, and the 13 text/tertiary contrast pairs are back on the known list in docs/contrast-findings.md. In Figma the dark sidebar's hover and selected layer is a solid layer again; the code keeps its 10% and 15% overlay as in 1.0.1.
+
 ## [1.0.2] - 2026-12-19
 
 ### Fixed
@@ -112,6 +117,7 @@ All 86 Figma components are now coded. This is the first complete release.
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[1.0.3]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v0.7.1...v1.0.0

@@ -79,7 +79,7 @@ Notes:
 | nav/width | 232 | Sidebar width in stories and patterns (Nav item fills its parent) | Fixed frame width in Figma |
 
 Notes:
-- Nav item, Icon rail item and Workspace switcher use `text/inverse` at 10% (hover) and 15% (selected) over `surface/inverse`. Figma matches this since 1.0.2 (Nav item and Icon rail item); Workspace switcher has no inverse hover variant in Figma.
+- Nav item, Icon rail item and Workspace switcher use `text/inverse` at 10% (hover) and 15% (selected) over `surface/inverse`. Figma stacks a solid `text/inverse` fill at 100%, which hides the label; see contrast-findings.md.
 - Tab and Tab bar are separate exports. Tab bar adds the tablist role, arrow keys, Home and End, and aria-controls when you pass idBase.
 - Pagination range has no page-number links on purpose; Figma shows only previous and next.
 

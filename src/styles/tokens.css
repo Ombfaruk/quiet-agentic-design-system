@@ -493,7 +493,7 @@
   --surface-inverse-muted: var(--white-alpha-16);
   --text-primary: var(--neutral-900);
   --text-secondary: var(--neutral-600);
-  --text-tertiary: var(--neutral-600);
+  --text-tertiary: var(--neutral-500);
   --text-disabled: var(--neutral-400);
   --text-inverse: var(--neutral-0);
   --text-link: var(--accent-text);
@@ -715,7 +715,7 @@
   --surface-inverse-muted: var(--black-alpha-8);
   --text-primary: var(--neutral-50);
   --text-secondary: var(--neutral-400);
-  --text-tertiary: var(--neutral-400);
+  --text-tertiary: var(--neutral-500);
   --text-disabled: var(--neutral-600);
   --text-inverse: var(--neutral-900);
   --text-link: var(--blue-300);
