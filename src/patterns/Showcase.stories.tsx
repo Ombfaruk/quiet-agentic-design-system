@@ -47,7 +47,7 @@ function Group({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="flex flex-col gap-16">
       <h2 className="type-title-18 text-text-primary">{title}</h2>
-      <div className="columns-1 gap-16 md:columns-2 xl:columns-3">{children}</div>
+      <div className="columns-3 gap-16">{children}</div>
     </section>
   );
 }
@@ -242,7 +242,7 @@ export async function sendRenewals(deals: Deal[]) {
         <Tile>
           <Card title="Weekly renewals check">
             <div className="flex flex-col items-center">
-              <TriggerPill kind="schedule">Every Monday at 9:00</TriggerPill>
+              <TriggerPill kind="schedule">Monday at 9:00</TriggerPill>
               <Connector />
               <NodeCard type="ai" name="Find renewals at risk" summary="Usage down 20% or an open escalation" titleAs="h4" />
               <Connector />
