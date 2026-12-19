@@ -123,11 +123,7 @@ function Showcase() {
           </Plan>
         </Tile>
         <Tile>
-          <Card title="Context window" description="Long chats get summarised before they lose early turns.">
-            <div className="flex flex-col gap-12">
-              <ContextMeter layout="card" used={164_000} limit={200_000} inputTokens={148_900} outputTokens={15_100} cacheRead={96_000} cost="$1.86" />
-            </div>
-          </Card>
+          <ContextMeter layout="card" used={164_000} limit={200_000} inputTokens={148_900} outputTokens={15_100} cacheRead={96_000} cost="$1.86" />
         </Tile>
         <Tile>
           <Composer
