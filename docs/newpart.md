@@ -125,3 +125,17 @@ Notes:
 - Condition row writes its error under the row and links it with aria-describedby; Figma only turns the value red, which is colour alone.
 - Node card selected uses `border/focus` with the focus shadow at the normal border width; Figma draws a 1.5 stroke, which is off the scale.
 - Patterns/Workflow builder shows a tool Page header, a vertical flow of Node cards and the selected step's Condition block.
+
+## Added in 1.2.0 (agentic components)
+
+| Token | Value | Used by | Why it is NewPart |
+|---|---|---|---|
+| context-meter/width | 288 | Context meter card | Fixed frame width in Figma |
+| tool-call/width | 520 | Tool call group (open), approval | Fixed frame width in Figma |
+| agent-question/width | 560 | Agent question | Fixed frame width in Figma |
+
+Notes:
+- Code block and Drop zone fill their container in code; Figma shows them at 560 and 400.
+- Context meter's ring is drawn in code (two circles), not with Progress ring, so it can show any value. Figma draws it with two arcs.
+- Code block's colours are status text tokens: keyword violet, string success, number warning, function info, comment text/tertiary. Figma's mono font draws `=>` as one glyph; the code font may not.
+

@@ -691,6 +691,9 @@
   --prompt-chip-width: 260px;
   --composer-max-height: 200px;
   --node-card-width: 320px;
+  --context-meter-width: 288px;
+  --tool-call-width: 520px;
+  --agent-question-width: 560px;
   --elevation-xs: 0px 1px 2px 0px var(--shadow-soft);
   --elevation-sm: 0px 1px 2px 0px var(--shadow-soft), 0px 2px 6px 0px var(--shadow-soft);
   --elevation-md: 0px 2px 6px 0px var(--shadow-soft), 0px 8px 24px 0px var(--shadow-medium);

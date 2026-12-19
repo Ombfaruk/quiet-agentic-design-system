@@ -238,6 +238,9 @@
   --spacing-prompt-chip-width: var(--prompt-chip-width);
   --spacing-composer-max-height: var(--composer-max-height);
   --spacing-node-card-width: var(--node-card-width);
+  --spacing-context-meter-width: var(--context-meter-width);
+  --spacing-tool-call-width: var(--tool-call-width);
+  --spacing-agent-question-width: var(--agent-question-width);
   --spacing-input-height: var(--input-height);
   --spacing-input-pad-x: var(--input-pad-x);
   --spacing-card-pad: var(--card-pad);
