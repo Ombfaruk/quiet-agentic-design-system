@@ -17,4 +17,4 @@ import { Button, Dialog, Icon } from 'quiet-agentic-design-system';
 <html data-brand="mono" data-theme="light" data-density="default">
 ```
 
-Start with [AGENTS.md](./AGENTS.md).
+Start with [AGENTS.md](./AGENTS.md). AI tools can read [llms.txt](https://ombfaruk.github.io/quiet-agentic-design-system/llms.txt) and the [components.json](https://ombfaruk.github.io/quiet-agentic-design-system/components.json) manifest.
