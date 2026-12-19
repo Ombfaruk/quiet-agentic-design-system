@@ -158,7 +158,7 @@ export const ToolCallGroup = forwardRef<HTMLDivElement, ToolCallGroupProps>(func
     <div
       ref={ref}
       data-state={open ? 'open' : 'collapsed'}
-      className={cx(open ? 'flex w-tool-call-width max-w-full flex-col rounded-10 border border-border-default bg-surface-sheet pb-12' : 'inline-flex rounded-8 bg-surface-muted hover:bg-surface-muted-strong', className)}
+      className={cx(open ? 'flex w-tool-call-width max-w-full flex-col rounded-10 border border-border-default bg-surface-sheet pb-12' : 'inline-flex self-start rounded-8 bg-surface-muted hover:bg-surface-muted-strong', className)}
       {...rest}
     >
       {summary}

@@ -2,6 +2,12 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). 1.0.0 is the first release with all 86 Figma components coded.
 
+## [1.3.1] - 2026-12-19
+
+### Fixed
+- Tool call group stays as wide as its text when collapsed inside a column, instead of stretching across it.
+- Showcase lays its cards out in three columns (the theme has no breakpoints, so the responsive classes did nothing) and the weekly trigger no longer reads "Every Every Monday".
+
 ## [1.3.0] - 2026-12-19
 
 ### Added
