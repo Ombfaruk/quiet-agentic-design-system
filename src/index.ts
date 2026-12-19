@@ -88,3 +88,8 @@ export { ConditionBlock, type ConditionBlockProps, type ConditionBlockOp } from 
 export { NodeCard, type NodeCardProps, type NodeType } from './components/node-card/NodeCard';
 export { Connector, type ConnectorProps, type ConnectorKind } from './components/connector/Connector';
 export { cx } from './lib/cx';
+export { ContextMeter, contextLevel, type ContextMeterProps, type ContextMeterLevel, type ContextMeterLayout } from './components/context-meter/ContextMeter';
+export { ToolCall, ToolCallGroup, type ToolCallProps, type ToolCallGroupProps, type ToolCallState } from './components/tool-call/ToolCall';
+export { AgentQuestion, type AgentQuestionProps, type AgentQuestionOption, type AgentQuestionAnswer, type AgentQuestionState } from './components/agent-question/AgentQuestion';
+export { CodeBlock, highlightLine, syntaxColors, type CodeBlockProps } from './components/code-block/CodeBlock';
+export { DropZone, type DropZoneProps, type DropZoneRejection } from './components/drop-zone/DropZone';

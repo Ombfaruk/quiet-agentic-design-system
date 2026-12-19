@@ -2,6 +2,13 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). 1.0.0 is the first release with all 86 Figma components coded.
 
+## [1.2.0] - 2026-12-19
+
+### Added
+- 5 agentic components, designed in Figma first (AI page) and coded with tests, axe and contracts: `ContextMeter` (context window use, tokens and cost; warning from 75%, full with a way out), `ToolCall` and `ToolCallGroup` (what the agent ran, with an approval state that asks before a risky call), `AgentQuestion` (the agent stops and asks; number keys pick, Enter continues), `CodeBlock` (copy, line numbers, syntax colours from tokens, collapses long code) and `DropZone` (drop or browse, names any file it turns away).
+- NewPart tokens `context-meter/width` (288), `tool-call/width` (520), `agent-question/width` (560).
+- Decision map rows for the new components.
+
 ## [1.1.0] - 2026-12-19
 
 ### Added

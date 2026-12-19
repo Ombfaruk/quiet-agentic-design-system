@@ -57,6 +57,12 @@
 | Give starter prompts on an empty chat | `PromptChip` (three or four, real work) | Generic prompts; chips after the chat starts |
 | Show something the agent made | `ArtifactCard` (card at the end, inline in a list) | Pasting the whole doc into the chat; File row |
 | Let people write to the agent | `Composer` (Stop while running, blocked with a reason) | A disabled box with no reason |
+| Show how full the context window is, with tokens and cost | `ContextMeter` (trigger in the composer toolbar, card in a usage panel) | A bar people must watch every turn; full with no way out |
+| Show what tools the agent ran | `ToolCallGroup` with `ToolCall`s (collapsed once the answer is done) | Every call open by default; secrets in the input |
+| Ask before a call that sends, pays, deletes or reaches people | `ToolCall` with `state="approval"` | Approval on read-only calls; a Dialog for a single call |
+| Let the agent stop and ask the person to choose | `AgentQuestion` (2 to 8 options, answered folds to one line) | Questions the agent could look up; a pre-picked option that sends or pays |
+| Show code, commands or config | `CodeBlock` (collapses past 12 lines) | Prose in a code block; hand-picked colours |
+| Let people add files by dropping or browsing | `DropZone`, then `FileRow` for each file | Hidden limits; "Upload failed" with no file name |
 | Say what starts a workflow | `TriggerPill` at the top of the flow | A code name for the event; two triggers in one pill |
 | Join rules or steps with IF, AND, OR, THEN | `Combinator` | Symbols; lower case; AND and OR mixed in one block |
 | Write one rule as a sentence | `ConditionRow` (field, operator, value) | Symbols like > or ==; an error shown only by colour |
