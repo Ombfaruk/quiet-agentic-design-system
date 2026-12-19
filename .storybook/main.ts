@@ -7,7 +7,7 @@ const config: StorybookConfig = {
   storySorts: [
     {
       order: [
-        'Introduction', 'Getting started', 'For AI agents', 'Changelog',
+        'Introduction', 'Showcase', 'Getting started', 'For AI agents', 'Changelog',
         'Foundations', ['Tokens', 'Icons'],
         'Components', ['Base', 'Actions', 'Inputs', 'Display', 'Containers', 'Navigation', 'Data', 'AI', 'Workflow'],
         'Patterns',

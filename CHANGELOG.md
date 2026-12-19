@@ -2,6 +2,11 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). 1.0.0 is the first release with all 86 Figma components coded.
 
+## [1.3.0] - 2026-12-19
+
+### Added
+- Showcase page, right after Introduction: one story (a made-up company's renewals agent) told in cards with real words. It covers asking and answering with tool calls and sources, the agent's question, an approval, a plan, the context meter in the composer, code, file upload, an approvals list, agent budget, an agents table and a weekly workflow.
+
 ## [1.2.0] - 2026-12-19
 
 ### Added
