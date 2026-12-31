@@ -18,3 +18,7 @@ import { Button, Dialog, Icon } from 'quiet-agentic-design-system';
 ```
 
 Start with [AGENTS.md](./AGENTS.md). AI tools can read [llms.txt](https://ombfaruk.github.io/quiet-agentic-design-system/llms.txt) and the [components.json](https://ombfaruk.github.io/quiet-agentic-design-system/components.json) manifest.
+
+## License
+
+MIT, see [LICENSE](./LICENSE). The icons are based on [Hugeicons](https://hugeicons.com) free icons (MIT); see [THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md).
