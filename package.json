@@ -1,8 +1,26 @@
 {
   "name": "quiet-agentic-design-system",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "Quiet Agentic Design System: tokens, icons and React components coded from Figma.",
-  "private": true,
+  "license": "MIT",
+  "author": "Omar Faruk",
+  "homepage": "https://ombfaruk.github.io/quiet-agentic-design-system/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ombfaruk/quiet-agentic-design-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ombfaruk/quiet-agentic-design-system/issues"
+  },
+  "keywords": [
+    "design-system",
+    "react",
+    "tailwindcss",
+    "storybook",
+    "components",
+    "ai-agents",
+    "figma"
+  ],
   "type": "module",
   "sideEffects": [
     "**/*.css"
@@ -19,7 +37,8 @@
     "./tokens.css": "./dist/tokens.css"
   },
   "files": [
-    "dist"
+    "dist",
+    "THIRD-PARTY-NOTICES.md"
   ],
   "scripts": {
     "tokens": "node scripts/build-tokens.mjs",

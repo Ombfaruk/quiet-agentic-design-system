@@ -2,6 +2,16 @@
 
 All notable changes to the Quiet Agentic Design System. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). 1.0.0 is the first release with all 86 Figma components coded.
 
+## [1.3.3] - 2026-12-31
+
+### Added
+- MIT license (`LICENSE`), copyright Omar Faruk, so anyone can use, change and ship the system.
+- `THIRD-PARTY-NOTICES.md` with the Hugeicons MIT notice for the icons, plus notes on fonts and dependencies. It ships in the npm package.
+- `license`, `author`, `homepage`, `repository`, `bugs` and `keywords` in package.json.
+
+### Changed
+- package.json is no longer marked `private`, so it can be published to npm later. Nothing is published by this change.
+
 ## [1.3.2] - 2026-12-19
 
 ### Fixed
@@ -147,6 +157,7 @@ All 86 Figma components are now coded. This is the first complete release.
 ### Fixed
 - Avatar group overlap tokens now carry px units.
 
+[1.3.3]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v1.3.2...v1.3.3
 [1.0.3]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/Ombfaruk/quiet-agentic-design-system/compare/v1.0.0...v1.0.1
